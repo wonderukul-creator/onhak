@@ -1,0 +1,74 @@
+{
+ "id": "./",
+ "name": "온학년",
+ "short_name": "온학년",
+ "description": "우리 학년이 함께 쓰는 업무판",
+ "lang": "ko",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#fff2e6",
+ "theme_color": "#ffcaa8",
+ "icons": [
+  {
+   "src": "icon16.png",
+   "sizes": "16x16",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon24.png",
+   "sizes": "24x24",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon32.png",
+   "sizes": "32x32",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon48.png",
+   "sizes": "48x48",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon64.png",
+   "sizes": "64x64",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon96.png",
+   "sizes": "96x96",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon128.png",
+   "sizes": "128x128",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon256.png",
+   "sizes": "256x256",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
